@@ -1,0 +1,36 @@
+name: 🐛 Signaler un bug
+description: Quelque chose ne marche pas comme prévu dans Lingua.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version de Lingua
+      description: Dans Lingua, Paramètres → Mises à jour.
+      placeholder: "0.2.6"
+    validations:
+      required: true
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Que s'est-il passé ?
+      description: Ce que tu faisais, ce qui s'est passé, et ce que tu attendais.
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Comment le refaire (si tu sais)
+      placeholder: |
+        1. J'ouvre…
+        2. Je clique sur…
+  - type: textarea
+    id: captures
+    attributes:
+      label: Captures d'écran
+      description: Tu peux glisser une image ici.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+      placeholder: "Windows 11"
