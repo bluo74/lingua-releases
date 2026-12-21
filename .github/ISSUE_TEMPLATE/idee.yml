@@ -1,0 +1,11 @@
+name: 💡 Proposer une idée
+description: Une fonction, une amélioration ou un retour sur Lingua.
+labels: ["idée"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ton idée
+      description: Qu'aimerais-tu que Lingua fasse, et pourquoi ?
+    validations:
+      required: true
